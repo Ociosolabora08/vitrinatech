@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description:
     "Automatización de WhatsApp, presencia en Google y capacitación en IA para negocios que no tienen un departamento de sistemas. Diagnóstico gratuito de 30 minutos.",
   metadataBase: new URL("https://vitrinatech.vercel.app"),
+  alternates: { canonical: "/" },
   openGraph: {
     title: "VitrinaTech — Tecnología que vende",
     description:

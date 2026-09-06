@@ -11,7 +11,11 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200/60 bg-cream/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <a href="#inicio" aria-label={`${SITE.name} — inicio`} className="text-lg">
+        <a
+          href="#inicio"
+          aria-label={`${SITE.name} — inicio`}
+          className="rounded-sm text-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-600"
+        >
           <Logo />
         </a>
         <nav aria-label="Principal" className="hidden gap-7 text-sm font-medium text-ink-soft md:flex">
