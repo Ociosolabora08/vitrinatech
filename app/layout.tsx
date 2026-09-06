@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
+import { SITE } from "@/lib/data";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   title: "VitrinaTech — Tecnología que vende",
   description:
     "Automatización de WhatsApp, presencia en Google y capacitación en IA para negocios que no tienen un departamento de sistemas. Diagnóstico gratuito de 30 minutos.",
-  metadataBase: new URL("https://vitrinatech.vercel.app"),
+  metadataBase: new URL(SITE.url),
   alternates: { canonical: "/" },
   openGraph: {
     title: "VitrinaTech — Tecnología que vende",
@@ -17,6 +18,11 @@ export const metadata: Metadata = {
       "Tu negocio vendiendo mientras duermes: WhatsApp automatizado con IA, web y Google Business en 5 días, precio cerrado.",
     locale: "es_CO",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, type: "image/png" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og.png"],
   },
 };
 
