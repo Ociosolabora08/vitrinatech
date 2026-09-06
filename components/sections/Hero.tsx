@@ -28,7 +28,7 @@ export function Hero() {
               href={whatsappLink(SITE.whatsappDefaultMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-brand-600 px-6 py-3 font-semibold text-white shadow-md transition-colors hover:bg-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+              className="rounded-full bg-brand-700 px-6 py-3 font-semibold text-white shadow-md transition-colors hover:bg-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
             >
               Agendar diagnóstico gratuito
             </a>

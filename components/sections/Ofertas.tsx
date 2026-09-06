@@ -34,7 +34,7 @@ export function Ofertas() {
               }`}
             >
               {offer.highlight && (
-                <span className="mb-4 inline-flex w-fit rounded-full bg-brand-600 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
+                <span className="mb-4 inline-flex w-fit rounded-full bg-brand-700 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white">
                   Más elegido
                 </span>
               )}
@@ -63,7 +63,7 @@ export function Ofertas() {
                 rel="noopener noreferrer"
                 className={`mt-6 rounded-full px-5 py-2.5 text-center text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700 ${
                   offer.highlight
-                    ? "bg-brand-600 text-white hover:bg-brand-700"
+                    ? "bg-brand-700 text-white hover:bg-brand-800"
                     : "border border-slate-300 bg-white text-ink hover:border-brand-500 hover:text-brand-700"
                 }`}
               >

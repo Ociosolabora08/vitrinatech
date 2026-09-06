@@ -5,7 +5,7 @@ export function CtaFinal() {
   return (
     <section id="contacto" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <Reveal>
-        <div className="rounded-3xl bg-gradient-to-br from-brand-600 to-brand-700 p-10 text-center text-white sm:p-14">
+        <div className="rounded-3xl bg-gradient-to-br from-brand-700 to-brand-800 p-10 text-center text-white sm:p-14">
           <h2 className="font-display text-3xl font-bold sm:text-4xl">
             ¿Cuántas ventas pierdes hoy por no responder el WhatsApp?
           </h2>
