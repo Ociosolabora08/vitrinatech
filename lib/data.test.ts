@@ -1,4 +1,4 @@
-import { SITE, OFFERS, DEMOS, TESTIMONIALS, STORY, whatsappLink } from "./data";
+import { SITE, OFFERS, PROJECTS, DEMOS, TESTIMONIALS, STORY, whatsappLink } from "./data";
 
 describe("SITE", () => {
   it("tiene los campos de marca completos", () => {
@@ -26,6 +26,33 @@ describe("OFFERS", () => {
   it("solo el paquete está destacado", () => {
     expect(OFFERS.filter((o) => o.highlight)).toHaveLength(1);
     expect(OFFERS.find((o) => o.highlight)?.id).toBe("paquete");
+  });
+});
+
+describe("PROJECTS", () => {
+  it("muestra primero los proyectos terminados y después los que están en desarrollo", () => {
+    expect(PROJECTS.map((p) => p.id)).toEqual([
+      "pura-esencia",
+      "vitrinatech",
+      "automatizacion-n8n",
+      "agente-ventas",
+    ]);
+    expect(PROJECTS.filter((p) => p.status === "Terminado")).toHaveLength(2);
+    expect(PROJECTS.filter((p) => p.status === "En desarrollo")).toHaveLength(2);
+  });
+
+  it("el proyecto de Pura Esencia enlaza al sitio en producción con imagen optimizada", () => {
+    const pura = PROJECTS.find((p) => p.id === "pura-esencia");
+    expect(pura?.url).toBe("https://puraesencia.netlify.app/");
+    expect(pura?.image).toMatch(/\.webp$/);
+  });
+
+  it("cada proyecto tiene stack, rol y resultado", () => {
+    for (const p of PROJECTS) {
+      expect(p.stack.length).toBeGreaterThan(0);
+      expect(p.role.length).toBeGreaterThan(3);
+      expect(p.result.length).toBeGreaterThan(3);
+    }
   });
 });
 

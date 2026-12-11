@@ -7,15 +7,15 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const sora = Sora({ subsets: ["latin"], variable: "--font-sora", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "VitrinaTech — Tecnología que vende",
+  title: "Jhonier Romero — Portafolio | VitrinaTech",
   description:
-    "Automatización de WhatsApp, presencia en Google y capacitación en IA para negocios que no tienen un departamento de sistemas. Diagnóstico gratuito de 30 minutos.",
+    "Portafolio de Jhonier Romero: aplicaciones web, automatización con n8n e IA, y agentes que resuelven problemas reales de negocio.",
   metadataBase: new URL(SITE.url),
   alternates: { canonical: "/" },
   openGraph: {
-    title: "VitrinaTech — Tecnología que vende",
+    title: "Jhonier Romero — Portafolio | VitrinaTech",
     description:
-      "Tu negocio vendiendo mientras duermes: WhatsApp automatizado con IA, web y Google Business en 5 días, precio cerrado.",
+      "Aplicaciones web, automatización e IA. Proyectos en producción, con el problema, la solución y el resultado.",
     locale: "es_CO",
     type: "website",
     images: [{ url: "/og.png", width: 1200, height: 630, type: "image/png" }],

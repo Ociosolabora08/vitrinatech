@@ -2,9 +2,10 @@ import { Logo } from "@/components/Logo";
 import { SITE, whatsappLink } from "@/lib/data";
 
 const NAV = [
-  { href: "#ofertas", label: "Ofertas" },
-  { href: "#demos", label: "Demos" },
-  { href: "#historia", label: "¿Quién está detrás?" },
+  { href: "#proyectos", label: "Proyectos" },
+  { href: "#ofertas", label: "Servicios" },
+  { href: "#historia", label: "Sobre mí" },
+  { href: "#contacto", label: "Contacto" },
 ];
 
 export function Header() {
@@ -31,7 +32,7 @@ export function Header() {
           rel="noopener noreferrer"
           className="rounded-full bg-brand-700 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
         >
-          Diagnóstico gratis
+          Hablemos
         </a>
       </div>
     </header>

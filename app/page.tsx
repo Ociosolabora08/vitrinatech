@@ -1,9 +1,8 @@
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
+import { Proyectos } from "@/components/sections/Proyectos";
 import { Ofertas } from "@/components/sections/Ofertas";
-import { Demos } from "@/components/sections/Demos";
 import { Historia } from "@/components/sections/Historia";
-import { Testimonios } from "@/components/sections/Testimonios";
 import { CtaFinal } from "@/components/sections/CtaFinal";
 import { Footer } from "@/components/sections/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
@@ -14,10 +13,9 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <Proyectos />
         <Ofertas />
-        <Demos />
         <Historia />
-        <Testimonios />
         <CtaFinal />
       </main>
       <Footer />

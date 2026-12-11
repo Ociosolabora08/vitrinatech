@@ -5,12 +5,16 @@ import { Hero } from "./Hero";
 // (jsdom no lo implementa y Reveal lo usa).
 
 describe("Hero", () => {
-  it("muestra la promesa y el CTA de diagnóstico por WhatsApp", () => {
+  it("muestra la propuesta del portafolio y el CTA a proyectos", () => {
     render(<Hero />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Tecnología que vende");
-    expect(screen.getByText(/WhatsApp automatizado con IA/i)).toBeInTheDocument();
-    const cta = screen.getByRole("link", { name: /diagnóstico gratuito/i });
-    expect(cta).toHaveAttribute("href", expect.stringContaining("https://wa.me/"));
-    expect(cta).toHaveAttribute("target", "_blank");
+    expect(screen.getByText(/aplicaciones web, automatización de WhatsApp/i)).toBeInTheDocument();
+
+    const proyectos = screen.getByRole("link", { name: /ver proyectos/i });
+    expect(proyectos).toHaveAttribute("href", "#proyectos");
+
+    const whatsapp = screen.getByRole("link", { name: /hablemos por whatsapp/i });
+    expect(whatsapp).toHaveAttribute("href", expect.stringContaining("https://wa.me/"));
+    expect(whatsapp).toHaveAttribute("target", "_blank");
   });
 });

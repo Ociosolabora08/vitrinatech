@@ -1,7 +1,7 @@
 import { SITE, whatsappLink } from "@/lib/data";
 import { Reveal } from "@/components/Reveal";
 
-const TRUST = ["Precio cerrado", "Garantía de ajuste", "Instalado en 5 días"];
+const TRUST = ["Proyectos en producción", "Next.js · n8n · IA", "Disponible para trabajar"];
 
 export function Hero() {
   return (
@@ -10,13 +10,13 @@ export function Hero() {
       <div className="mx-auto max-w-6xl px-4 pb-20 pt-16 sm:px-6 sm:pt-24">
         <Reveal>
           <p className="mb-4 inline-flex items-center rounded-full border border-brand-200 bg-white px-3 py-1 text-xs font-semibold text-brand-700">
-            Diagnóstico gratuito de 30 minutos · Sin compromiso
+            {SITE.founder} · Portafolio de proyectos
           </p>
         </Reveal>
         <Reveal delay={80}>
           <h1 className="max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-            Tecnología que <span className="text-brand-600">vende</span> para negocios que no
-            tienen un departamento de sistemas
+            Tecnología que <span className="text-brand-600">vende</span>: aplicaciones,
+            automatización e IA
           </h1>
         </Reveal>
         <Reveal delay={160}>
@@ -25,18 +25,18 @@ export function Hero() {
         <Reveal delay={240}>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
+              href="#proyectos"
+              className="rounded-full bg-brand-700 px-6 py-3 font-semibold text-white shadow-md transition-colors hover:bg-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+            >
+              Ver proyectos
+            </a>
+            <a
               href={whatsappLink(SITE.whatsappDefaultMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-brand-700 px-6 py-3 font-semibold text-white shadow-md transition-colors hover:bg-brand-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
-            >
-              Agendar diagnóstico gratuito
-            </a>
-            <a
-              href="#ofertas"
               className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-ink transition-colors hover:border-brand-500 hover:text-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
             >
-              Ver las 3 ofertas
+              Hablemos por WhatsApp
             </a>
           </div>
         </Reveal>

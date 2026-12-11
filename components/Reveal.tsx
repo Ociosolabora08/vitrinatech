@@ -9,17 +9,26 @@ export function Reveal({ children, delay = 0 }: { children: React.ReactNode; del
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
+    // Respaldo: si el observer no alcanza a dispararse (scroll rápido, pestaña
+    // oculta, captura de página completa), el contenido se muestra igual.
+    const fallback = window.setTimeout(() => setVisible(true), 1500);
+
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
           setVisible(true);
+          window.clearTimeout(fallback);
           io.disconnect();
         }
       },
       { threshold: 0.15 }
     );
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      window.clearTimeout(fallback);
+      io.disconnect();
+    };
   }, []);
 
   return (

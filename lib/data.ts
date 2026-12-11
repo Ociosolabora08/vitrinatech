@@ -1,15 +1,15 @@
 export const SITE = {
   name: "VitrinaTech",
-  tagline: "Tecnología que vende para negocios que no tienen un departamento de sistemas",
+  tagline: "Tecnología que vende: aplicaciones, automatización e IA",
   subheadline:
-    "WhatsApp automatizado con IA, presencia en Google y capacitación para tu equipo — instalados y funcionando en 5 días, con precio cerrado. Sin agencias ni intermediarios.",
-  whatsappNumber: "573000000000", // PENDIENTE USUARIO: reemplazar por el número real de Jhonier (ej. 573001234567)
+    "Soy Jhonier Romero. Construyo aplicaciones web, automatización de WhatsApp con IA y agentes que resuelven problemas reales de negocio. Aquí puedes ver lo que ya está en producción.",
+  whatsappNumber: "573015474268", // WhatsApp personal de Jhonier (formato internacional, sin + ni espacios)
   whatsappDefaultMessage:
-    "Hola Jhonier, vi VitrinaTech y quiero agendar el diagnóstico gratuito de 30 minutos para mi negocio.",
+    "Hola Jhonier, vi tu portafolio en VitrinaTech y me gustaría hablar contigo.",
   founder: "Jhonier Romero",
   founderRole:
-    "Fundador de VitrinaTech · Administrador de empresas · Comercial retail · Técnico en cómputo",
-  zones: "Atendemos negocios presenciales de tu ciudad. Escríbenos por WhatsApp y confirmamos cobertura hoy mismo.",
+    "Fundador de VitrinaTech · Desarrollador de aplicaciones e IA · Administrador de empresas · Técnico en cómputo",
+  zones: "Atiendo negocios y procesos de selección en Colombia. Escríbeme por WhatsApp y coordinamos.",
   url: "https://vitrinatech.vercel.app",
 } as const;
 
@@ -67,6 +67,88 @@ export const OFFERS = [
     highlight: false,
   },
 ] as const;
+
+export type Project = {
+  id: string;
+  name: string;
+  category: "Aplicación web" | "Automatización" | "Agente de IA";
+  status: "Terminado" | "En desarrollo";
+  summary: string;
+  problem: string;
+  solution: string;
+  stack: readonly string[];
+  role: string;
+  result: string;
+  url?: string;
+  image?: string;
+};
+
+export const PROJECTS: readonly Project[] = [
+  {
+    id: "pura-esencia",
+    name: "Pura Esencia",
+    category: "Aplicación web",
+    status: "Terminado",
+    summary:
+      "Catálogo digital de velas artesanales con panel administrativo y pedidos por WhatsApp.",
+    problem:
+      "La marca vendía solo por chat y no tenía un lugar central donde mostrar productos, precios y disponibilidad.",
+    solution:
+      "Aplicación Next.js 16 con catálogo público, panel protegido, imágenes optimizadas y cierre de pedido por WhatsApp.",
+    stack: ["Next.js 16", "TypeScript", "Tailwind 4", "Turso / libSQL", "Sharp"],
+    role: "Diseño, desarrollo full-stack, seguridad y despliegue.",
+    result:
+      "Sitio en producción con productos, precios y pedidos directos por WhatsApp.",
+    url: "https://puraesencia.netlify.app/",
+    image: "/proyectos/pura-esencia.webp",
+  },
+  {
+    id: "vitrinatech",
+    name: "VitrinaTech",
+    category: "Aplicación web",
+    status: "Terminado",
+    summary:
+      "Mi vitrina profesional: proyectos, servicios y contacto en un solo lugar.",
+    problem:
+      "Necesitaba un espacio propio para mostrar lo que construyo y que un reclutador o cliente lo entienda en minutos.",
+    solution:
+      "Sitio estático en Next.js con contenido centralizado, SEO, accesibilidad AA y pruebas automatizadas.",
+    stack: ["Next.js 16", "TypeScript", "Tailwind 4", "Vitest"],
+    role: "Diseño, desarrollo y contenido.",
+    result: "Sitio ligero, accesible y con 12 pruebas automatizadas.",
+    image: "/proyectos/vitrinatech.webp",
+  },
+  {
+    id: "automatizacion-n8n",
+    name: "Automatización de publicaciones",
+    category: "Automatización",
+    status: "En desarrollo",
+    summary:
+      "Flujo en n8n para publicar y registrar contenido sin trabajo manual.",
+    problem:
+      "Publicar a mano consume tiempo y se vuelve inconsistente cuando hay varias tareas.",
+    solution:
+      "n8n como orquestador, Telegram como primer canal y una hoja de cálculo como registro.",
+    stack: ["n8n", "Telegram Bot API", "Google Sheets"],
+    role: "Diseño del flujo, operación y documentación.",
+    result: "Primer flujo funcional en construcción (Fase C del plan).",
+  },
+  {
+    id: "agente-ventas",
+    name: "Agente de ventas con IA",
+    category: "Agente de IA",
+    status: "En desarrollo",
+    summary:
+      "Asistente que responde dudas de producto, califica y escala a una persona.",
+    problem:
+      "Responder siempre las mismas preguntas limita el tiempo para vender y atender bien.",
+    solution:
+      "Bot en Telegram con LLM, una FAQ única como fuente de verdad y escalado a humano.",
+    stack: ["n8n", "LLM", "Telegram", "FAQ única"],
+    role: "Arquitectura, prompts y reglas de escalado.",
+    result: "Prototipo en construcción con la arquitectura ya definida.",
+  },
+];
 
 export const DEMOS: readonly {
   title: string;
