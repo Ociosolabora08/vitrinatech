@@ -7,11 +7,9 @@ Todo el texto de la página vive en **`lib/data.ts`**:
 - `SITE` — nombre, promesa, número de WhatsApp (`whatsappNumber`), mensaje por defecto.
 - `PROJECTS` — proyectos del portafolio (nombre, problema, solución, stack, rol, resultado, URL e imagen en `public/proyectos/`).
 - `OFFERS` — las 3 ofertas con precios (cambia el precio ahí y la página se actualiza).
-- `DEMOS` — videos: agrega `{ title, description, src: "/demos/video.mp4" }` (sube el
-  archivo a `public/demos/`) y el video aparece solo en la sección.
-- `TESTIMONIALS` — agregas `{ name, business, quote }` y la sección de testimonios
-  aparece sola.
 - `STORY` — las 5 líneas de tu historia.
+- `DEMOS` y `TESTIMONIALS` — existen en el código pero **hoy no se muestran** en la
+  página; se activarán cuando haya videos y testimonios reales.
 
 ## Desarrollo
 ```bash
@@ -20,6 +18,16 @@ npm run dev    # http://localhost:3000
 npm test       # vitest
 npm run build  # genera el sitio estático en out/
 ```
+
+## Repositorio público
+El código vive en `github.com/Ociosolabora08/vitrinatech`. Ojo: el repositorio Git de
+trabajo es la carpeta padre `Marca personal`, así que para publicar solo esta carpeta se
+usa un push por subtree (no `git push` normal):
+
+```bash
+git subtree push --prefix=vitrinatech vitrinatech main
+```
+(`vitrinatech` es el remoto que apunta al repo público.)
 
 ## Deploy (Vercel, gratis)
 1. Sube el repo a GitHub.
